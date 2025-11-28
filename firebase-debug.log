@@ -1,0 +1,10 @@
+[debug] [2025-11-28T20:07:25.899Z] ----------------------------------------------------------------------
+[debug] [2025-11-28T20:07:25.901Z] Command:       C:\nvm4w\nodejs\node.exe C:\nvm4w\nodejs\node_modules\firebase-tools\lib\bin\firebase.js login
+[debug] [2025-11-28T20:07:25.901Z] CLI Version:   14.26.0
+[debug] [2025-11-28T20:07:25.902Z] Platform:      win32
+[debug] [2025-11-28T20:07:25.902Z] Node Version:  v22.14.0
+[debug] [2025-11-28T20:07:25.902Z] Time:          Sat Nov 29 2025 01:37:25 GMT+0530 (India Standard Time)
+[debug] [2025-11-28T20:07:25.902Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2025-11-28T20:07:25.904Z] >>> [apiv2][query] GET https://firebase-public.firebaseio.com/cli.json [none]
+[info] i  The Firebase CLI’s MCP server feature can optionally make use of Gemini in Firebase. Learn more about Gemini in Firebase and how it uses your data: https://firebase.google.com/docs/gemini-in-firebase#how-gemini-in-firebase-uses-your-data 
